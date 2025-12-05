@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit:wght@100..900&display=swap');
+
+:root{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: hsl(0, 0%, 8%);
+    height: 100dvh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    font-family: "Inter","sans-serif";
+    
+   
+}
+
+.container{
+    background-color: hsl(0, 0%, 12%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 290px;
+    border-radius: 30px;
+    color: hsl(0, 0%, 100%);
+   padding: 20px;
+}
+
+
+.content{
+    text-align: center;
+    gap: 10px;
+}
+.job p{
+    margin-top: 30px;
+    font-size: 13px;
+}
+
+
+.infos p:nth-child(1){
+    font-weight: 800;
+    font-size: 17px;
+    margin-top: 5px;
+}
+
+.infos p:nth-child(2){
+    color: hsl(75, 94%, 57%);
+    font-size: 10px;
+    font-weight: 800;
+
+}
+
+.content-img{
+    margin: 15px;
+}
+
+.content-img img{
+    width: 70px;
+    border-radius: 50%;
+}
+
+
+
+.liste p{
+    list-style: none;
+    background-color: hsl(0, 0%, 20%);
+    padding: 12px;
+    width: 260px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.liste p:hover{
+    background-color: hsl(75, 94%, 57%);
+    color: hsl(0, 0%, 8%);
+    cursor: pointer;
+
+}
+
